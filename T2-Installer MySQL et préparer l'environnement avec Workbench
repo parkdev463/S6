@@ -1,0 +1,33 @@
+Installer MySQL et préparer l'environnement Workbench
+1. Objectif
+L'objectif de cette tâche est d'installer et de configurer MySQL afin de pouvoir créer et gérer des bases de données SQL.
+2. Les étapes à réaliser
+1. Télécharger MySQL Installer depuis le site officiel.
+2. Installer MySQL Server et MySQL Workbench.
+3. Configurer MySQL Server :
+   - Port : 3306
+   - Utilisateur : root
+   - Définir un mot de passe.
+4. Ouvrir MySQL Workbench.
+5. Créer une connexion locale avec MySQL Server.
+6. Tester la connexion avec une requête SQL :
+SELECT VERSION();
+3. Les notions importantes
+Terme	Définition
+MySQL Server	Système de gestion de bases de données.
+MySQL Workbench	Interface graphique pour travailler avec MySQL.
+SQL	Langage utilisé pour communiquer avec la base de données.
+Root	Utilisateur administrateur.
+Localhost	Ordinateur local.
+Port 3306	Port de communication par défaut de MySQL.
+4. Livrable demandé
+Créer le fichier commandes.md dans le dossier de la tâche sur GitHub.
+
+Ce fichier doit contenir les informations de configuration et les commandes SQL exécutées.
+5. Résultat attendu
+À la fin de cette tâche, vous devez être capable de :
+- Installer MySQL Server et MySQL Workbench.
+- Configurer une connexion locale.
+- Vous connecter à MySQL Server.
+- Exécuter une première requête SQL.
+Conclusion : Cette tâche permet de préparer votre environnement de travail pour commencer à apprendre SQL et à créer des bases de données et des tables.
